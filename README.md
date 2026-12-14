@@ -11,8 +11,8 @@ Mondays, 16:15--17:45; AH-A 125
 - Nov 23, 2026: Frontend and backend / [Guest lecture on Wednesday Nov 25](https://www.mediacoop.uni-siegen.de/en/events/maslinsky_en/)
 - Nov 30, 2026: Project 2 (UI)
 - Dec 7,  2026: Code review / Context review
-- Dec 14, 2026: Guest: Collaborating on Github
-- Dec 21, 2026: Group project
+- Dec 14, 2026: Project: get data and show progress
+- Dec 21, 2026: Guest: Collaborating on Github
 - Dec 28, 2026: Weihnachten
 - Jan 4,  2027: Weihnachten
 - Jan 11, 2027: Group project: debriefing and conclusion
